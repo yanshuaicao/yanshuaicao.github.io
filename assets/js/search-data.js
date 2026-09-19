@@ -84,7 +84,25 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/neurips_2024/";
-            },},{id: "poetry-七绝-月夜独酌",
+            },},{id: "news-i-gave-an-invited-talk-modern-challenges-and-opportunities-in-financial-ai-an-interpretability-lens-at-kdd-finance-day-2025",
+          title: 'I gave an invited talk, “Modern Challenges and Opportunities in Financial AI: An...',
+          description: "",
+          section: "News",},{id: "news-can-llms-reason-abstractly-over-math-word-problems-without-cot-with-ziling-cheng-meng-cao-leila-pishdad-and-jackie-ck-cheung-is-published-at-emnlp-2025-tada",
+          title: 'Can LLMs Reason Abstractly Over Math Word Problems Without CoT? with Ziling Cheng,...',
+          description: "",
+          section: "News",},{id: "news-i-spent-a-day-building-vibeconf-a-small-weekend-experiment-for-browsing-the-neurips-2025-papers-as-a-map-and-taking-notes",
+          title: 'I spent a day building VibeConf, a small weekend experiment for browsing the...',
+          description: "",
+          section: "News",},{id: "news-lassoflexnet-flexible-neural-architecture-for-tabular-data-with-kry-yik-chau-lui-cheng-chi-and-kishore-basu-is-accepted-to-icml-2026-tada",
+          title: 'LassoFlexNet: Flexible Neural Architecture for Tabular Data with Kry Yik Chau Lui, Cheng...',
+          description: "",
+          section: "News",},{id: "news-jump-start-or-false-start-a-theoretical-and-empirical-evaluation-of-llm-initialized-bandits-with-adam-bayley-and-collaborators-is-accepted-by-tmlr-tada",
+          title: 'Jump Start or False Start? A Theoretical and Empirical Evaluation of LLM-initialized Bandits,...',
+          description: "",
+          section: "News",},{id: "news-loraquant-mixed-precision-quantization-of-lora-to-ultra-low-bits-for-llm-customization-with-amir-reza-mirzaei-yuqiao-wen-and-lili-mou-is-accepted-by-tmlr-tada",
+          title: 'LoRAQuant: Mixed-Precision Quantization of LoRA to Ultra-Low Bits for LLM Customization, with Amir...',
+          description: "",
+          section: "News",},{id: "poetry-七绝-月夜独酌",
           title: '七绝·月夜独酌',
           description: "异国月夜酒独酌，欲饮举杯心绪多。风送漂洋芳气去，亲情兴许已闻着！",
           section: "Poetry",handler: () => {
@@ -296,7 +314,7 @@ ninja.data = [{
               window.location.href = "/poetry/%E8%AF%BB%E4%B8%A4%E5%AE%8B%E8%AF%97%E8%AF%8D%E7%AE%80%E5%8F%B2%E6%9C%89%E6%84%9F/";
             },},{id: "poetry-五绝-无题",
           title: '五绝·无题',
-          description: "烟峦云岭翠，雨链小池潺。老友清平乐，新茶几盏泉。",
+          description: "烟峦云岭翠，雨链小池潺。老友清平乐，新茶几盏泉？",
           section: "Poetry",handler: () => {
               window.location.href = "/poetry/%E4%BA%94%E5%BE%8B%C2%B7%E6%97%A0%E9%A2%98/";
             },},{id: "poetry-七律-典故维也纳",
@@ -324,6 +342,16 @@ ninja.data = [{
           description: "游新苑，熏草夏蝉邀。日暮西风催雨早，晨曦秋水叹天高。诗酒念奴娇。",
           section: "Poetry",handler: () => {
               window.location.href = "/poetry/%E6%9C%9B%E6%B1%9F%E5%8D%97%C2%B7%E6%B8%B8%E6%96%B0%E8%8B%91/";
+            },},{id: "poetry-虞美人-南葡旧梦",
+          title: '虞美人·南葡旧梦',
+          description: "紫荆花下琉璃瓦，百岁浮光洒。山城依旧沐春风，不见当年叱咤，落霞中。萦纡古道渔村外，烟雨粘天海。待晴空草木山花，烂漫悬崖危处、笑天涯。",
+          section: "Poetry",handler: () => {
+              window.location.href = "/poetry/%E8%99%9E%E7%BE%8E%E4%BA%BA%C2%B7%E5%8D%97%E8%91%A1%E6%97%A7%E6%A2%A6/";
+            },},{id: "poetry-五绝-漂移",
+          title: '五绝·漂移',
+          description: "铁马踏云烟，嘶鸣破九天。鬓霜春勿笑，单骑入幽燕。",
+          section: "Poetry",handler: () => {
+              window.location.href = "/poetry/%E4%BA%94%E7%BB%9D%C2%B7%E6%BC%82%E7%A7%BB/";
             },},{id: "projects-adversarial-learning-and-robustness",
           title: 'Adversarial Learning and Robustness',
           description: "Research on adversarial robustness and adversarial learning approaches",
