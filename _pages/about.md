@@ -28,9 +28,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I build AI solutions that generate value for others, and conduct fundamental research and write classical style Chinese poems as creative outlets for myself.
+I build AI solutions, conduct research motivated by the applied problems, and write classical style Chinese poems as creative outlets for myself.
 
-At RBC Borealis, my job is "simple": 1) find ways AI can create or optimize value, 2) scale teams, technology, and business to make it happen.
+At RBC Borealis, a core part of [RBC's new enterprise AI Group](https://www.newswire.ca/news-releases/rbc-creates-new-ai-group-to-help-bring-top-ai-opportunities-to-market-882032136.html), my job is "simple": 1) find ways AI can create or optimize value, 2) scale teams, technology, and business to make it happen.
 
 Most of my product work is confidential, so this site focuses on [research](/projects/), [blog](/blog/) and [publications](/publications/) that I can share, and my [poems (颜辞)](/poetry/). 
 

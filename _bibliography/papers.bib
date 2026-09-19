@@ -4,6 +4,65 @@
 @string{aps = {American Physical Society,}}
 
 
+@article{bayley2026jumpstart,
+      bibtex_show={true},
+      abbr={TMLR},
+      title={Jump Start or False Start? A Theoretical and Empirical Evaluation of LLM-initialized Bandits},
+      author={Adam Bayley and Xiaodan Zhu and Raquel Aoki and Yanshuai Cao and Kevin H. Wilson},
+      journal={Transactions on Machine Learning Research},
+      year={2026},
+      arxiv={2604.02527},
+      html={https://openreview.net/forum?id=tojKjqIOBd},
+      abstract={Large language models can generate synthetic preference data to warm-start contextual bandits, but this only helps when those preferences are sufficiently aligned with real users. We study the effect of random corruption and systematic misalignment, derive a sufficient condition under which an LLM-based warm start improves on a cold start, and validate the analysis across multiple conjoint datasets and language models.},
+      selected={true},
+}
+
+@inproceedings{lui2026lassoflexnet,
+      bibtex_show={true},
+      abbr={ICML},
+      title={LassoFlexNet: Flexible Neural Architecture for Tabular Data},
+      author={Lui, Kry Yik Chau and Chi, Cheng and Basu, Kishore and Cao, Yanshuai},
+      booktitle={Forty-third International Conference on Machine Learning},
+      year={2026},
+      arxiv={2603.20631},
+      url={https://arxiv.org/abs/2603.20631},
+      abstract={Deep neural networks often underperform tree-based models on tabular data. LassoFlexNet incorporates inductive biases for irrelevant features, axis alignment, localized irregularities, feature heterogeneity, and training stability. Across 52 datasets from three benchmarks, it matches or outperforms leading tree-based models while retaining Lasso-like interpretability.},
+      selected={true},
+}
+
+@article{mirzaei2026loraquant,
+      bibtex_show={true},
+      abbr={TMLR},
+      title={LoRAQuant: Mixed-Precision Quantization of LoRA to Ultra-Low Bits for LLM Customization},
+      author={Mirzaei, Amir Reza and Wen, Yuqiao and Cao, Yanshuai and Mou, Lili},
+      journal={Transactions on Machine Learning Research},
+      year={2026},
+      arxiv={2510.26690},
+      html={https://openreview.net/forum?id=71svCWi178},
+      code={https://github.com/Anonymous890920/LoRAQuant},
+      abstract={LoRAQuant is a mixed-precision post-training quantization method for LoRA adapters. It uses singular value decomposition to concentrate important information into selected rows and columns, preserving those components at higher precision while quantizing the remainder to ultra-low bitwidth. Experiments on mathematical reasoning, coding, and summarization show comparable or better performance with substantially fewer bits.},
+      selected={true},
+}
+
+@inproceedings{cheng2025llmsreasonabstractly,
+      bibtex_show={true},
+      abbr={EMNLP},
+      title={Can {LLM}s Reason Abstractly Over Math Word Problems Without {CoT}? Disentangling Abstract Formulation From Arithmetic Computation},
+      author={Cheng, Ziling and Cao, Meng and Pishdad, Leila and Cao, Yanshuai and Cheung, Jackie CK},
+      booktitle={Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+      month={nov},
+      year={2025},
+      address={Suzhou, China},
+      publisher={Association for Computational Linguistics},
+      pages={14306--14333},
+      doi={10.18653/v1/2025.emnlp-main.723},
+      html={https://aclanthology.org/2025.emnlp-main.723/},
+      arxiv={2505.23701},
+      abstract={Final-answer metrics for math word problems conflate abstract formulation with arithmetic computation. Through disentangled evaluation, the paper finds that performance without chain-of-thought is primarily bottlenecked by computation rather than formulation, and that chain-of-thought mainly helps computation. Causal interventions further support an abstract-then-compute mechanism in model representations.},
+      selected={true},
+}
+
+
 @article{wen2025exploringmodelinvariancediscrete,
       title={Exploring Model Invariance with Discrete Search for Ultra-Low-Bit Quantization}, 
       author={Yuqiao Wen and Yanshuai Cao and Lili Mou},
@@ -41,6 +100,7 @@
       journal={arXiv preprint arXiv:2410.20650},
       arxiv={2410.20650},
       year={2024},
+      code={https://github.com/BorealisAI/neuzip},
       abstract={The performance of neural networks improves when more parameters are used. However, the model sizes are constrained by the available on-device memory during training and inference. Although applying techniques like quantization can alleviate the constraint, they suffer from performance degradation. In this work, we introduce NeuZip, a new weight compression scheme based on the entropy of floating-point numbers in neural networks. With NeuZip, we are able to achieve memory-efficient training and inference without sacrificing performance. Notably, we significantly reduce the memory footprint of training a Llama-3 8B model from 31GB to less than 16GB, while keeping the training dynamics fully unchanged. In inference, our method can reduce memory usage by more than half while maintaining near-lossless performance. Our code is publicly available.},
       selected={true},
       preview={neuzip.png},
@@ -682,7 +742,7 @@ preview={cholqr.png}
       note={US Patent 11,562,244}
 }
 
-@misc{yanshuai2023system,
+@misc{yanshuai2023performance,
       bibtex_show={true},
       abbr={Patent},
       title={System and method for improving deep neural network performance},
@@ -692,7 +752,7 @@ preview={cholqr.png}
       note={US Patent 11,755,916}
 }
 
-@misc{yanshuai2022system,
+@misc{yanshuai2022coherence,
       bibtex_show={true},
       abbr={Patent},
       title={System and method for cross-domain transferable neural coherence model},
@@ -702,7 +762,7 @@ preview={cholqr.png}
       note={US Patent 11,270,072}
 }
 
-@misc{yanshuai2023system,
+@misc{yanshuai2023longrange,
       bibtex_show={true},
       abbr={Patent},
       title={System and method for machine learning with long-range dependency},
@@ -762,14 +822,15 @@ preview={cholqr.png}
       note={US Patent App. 17/227,086}
 }
 
-@misc{yanshuai2022system,
+@misc{yanshuai2025transferable,
       bibtex_show={true},
       abbr={Patent},
       title={System and method for transferable natural language interface},
       author={Yanshuai, CAO and Xu, Peng and Keyi, TANG and Yang, Wei and Wenjie, ZI and Long, Teng and Cheung, Jackie Chit Kit and Huang, Chenyang and Lili, MOU and Shahidi, Hamidreza and others},
-      year={2022},
-      month=apr # "~28",
-      note={US Patent App. 17/508,914}
+      year={2025},
+      month=aug # "~26",
+      note={US Patent 12,399,892},
+      html={https://patents.google.com/patent/US12399892B2}
 }
 
 @misc{keyi2024transformer,
