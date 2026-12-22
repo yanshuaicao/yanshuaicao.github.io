@@ -24,5 +24,5 @@ When submitting an issue, please make sure to use the appropriate template.
 
 ## License
 
-By contributing to al-folio, you agree that your contributions will be licensed
-under the LICENSE file in the root directory of the source tree.
+By contributing original work to this site, you agree to license it under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
